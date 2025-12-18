@@ -3,4 +3,4 @@
 # Architecture diagram
 ![Architecture diagram](https://github.com/user-attachments/assets/3f1bc735-2117-4d80-bbc6-5326083ca3a6)
 # Figma link
-https://www.figma.com/design/RqekXQJcxN5cOMgaJxpjTi/M1?m=auto&t=g3QUE9xJ4fpfNLVr-6
+M3: https://www.figma.com/design/Od73jTtazXTHlVt2N5kodh/M3?node-id=0-1&p=f&t=UOQxg1v04WXLKhNa-0/ 
